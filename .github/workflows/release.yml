@@ -20,7 +20,7 @@ jobs:
     name: Installers and mod jar
     runs-on: windows-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
 
       - name: Verify tag and shipped package versions
         shell: pwsh
