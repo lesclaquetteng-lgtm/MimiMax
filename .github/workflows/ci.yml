@@ -73,7 +73,7 @@ jobs:
           .\tools\checks\run-ui-tests.ps1 -Port 9233 -OutDir $out
       - name: Upload WebView2 screenshots
         if: always()
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: windows-ui-e2e
           path: ${{ runner.temp }}/aether-ui-shots
